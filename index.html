@@ -4,778 +4,509 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ஆதிமருத்துவன் சிவா  | Official Profile</title>
+<title>மக்கள் தலைவர் | அதிகாரப்பூர்வ இணையதளம்</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
 
 <style>
-*{
- margin:0;
- padding:0;
- box-sizing:border-box;
- scroll-behavior:smooth;
-}
-
+*{margin:0;padding:0;box-sizing:border-box}
 :root{
- --red:#c90016;
- --yellow:#ffcc00;
- --black:#151515;
- --white:#fff;
+ --primary:#123b32;
+ --secondary:#d7a84c;
+ --light:#f8f6f0;
+ --dark:#17231e;
 }
-
-body{
- font-family:'Poppins','Hind Madurai',sans-serif;
- color:#222;
- background:#fff;
- overflow-x:hidden;
-}
-
-.topbar{
- background:var(--black);
- color:white;
- padding:10px 7%;
- display:flex;
- justify-content:space-between;
- font-size:13px;
-}
-
-.topbar span{
- color:var(--yellow);
-}
+body{font-family:'Poppins','Hind Madurai',sans-serif;color:var(--dark)}
+a{text-decoration:none;color:inherit}
+html{scroll-behavior:smooth}
 
 header{
- background:white;
- display:flex;
- align-items:center;
- justify-content:space-between;
- padding:16px 7%;
- position:sticky;
- top:0;
- z-index:1000;
- box-shadow:0 3px 15px #0001;
+ position:sticky;top:0;z-index:1000;
+ background:white;box-shadow:0 3px 20px #bf090912;
 }
-
-.logo{
- display:flex;
- align-items:center;
- gap:12px;
+.navbar{
+ max-width:1450px;margin:auto;padding:12px 4%;
+ display:flex;align-items:center;justify-content:space-between;
+ gap:18px;
 }
+.brand{display:flex;align-items:center;gap:10px;min-width:190px}
+.brand img{width:55px;height:55px;object-fit:contain;border-radius:50%}
+.brand h2{font-size:21px;color:#fb0000;font-weight:800}
+.brand small{font-size:10px;color:#000000;letter-spacing:1px}
 
-.logo-icon{
- width:48px;
- height:48px;
- border-radius:50%;
- background:var(--red);
- color:white;
- display:grid;
- place-items:center;
- font-size:25px;
- font-weight:800;
- border:4px solid var(--yellow);
+.leaders{
+ display:flex;align-items:center;justify-content:center;
+ gap:2px;flex:1;
 }
-
-.logo h2{
- font-size:19px;
- color:var(--red);
-}
-
-.logo p{
- font-size:10px;
- color:#555;
-}
-
-nav{
- display:flex;
- gap:25px;
-}
-
-nav a{
- text-decoration:none;
- color:#100c0c;
- font-size:13px;
- font-weight:600;
+.leader{text-align:center;min-width:49px}   
+.leader img{
+ width:43px;height:43px;border-radius:25%;
+ object-fit:cover;border:1px solid var(--secondary);
  transition:.3s;
 }
+.leader img:hover{transform:scale(1.13)}
+.leader span{display:block;font-size:8px;font-weight:700;margin-top:3px;color:#555}
 
-nav a:hover{
- color:var(--red);
-}
-
-.menu-btn{
- display:none;
- font-size:26px;
- cursor:pointer;
-}
+nav{display:flex;align-items:center;gap:21px}
+nav a{font-size:12px;font-weight:700}
+nav a:hover{color:#b7862e}
+.menu-btn{display:none;border:0;background:none;font-size:27px;cursor:pointer}
 
 .hero{
- min-height:590px;
- background:
+ height:650px;position:relative;overflow:hidden;background:#15251f;
+}
+.slide{
+ position:absolute;inset:0;opacity:0;transition:opacity 1.2s;
+ background-size:cover;background-position:center;
+}
+.slide.active{opacity:1}
+.slide:after{
+ content:"";position:absolute;inset:0;
  
- url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrQO8nHgkT9u7cX3NVEulipCNrUOtrVv17Y4pbblnq_zUTA4XCR11ySF-Eni_sg0GHdFKkzl_yZDQOyZ8DDy-cxZDrakQF2uTma7cky9YXPmuhSArDpNLwTOb2P9gmEdB6Hg8D6tHwaV7SmbctwEz_wnUVTRh6Gb136RBm14nvQdwbWtFXpvRdJ_S5Clxz/s1920/Untitled%20Design%20(11).png');
- background-size:cover;
- background-position:center;
- display:flex;
- align-items:center;
- padding:70px 9%;
- color:white;
 }
-
 .hero-content{
- max-width:650px;
+ position:relative;z-index:2;color:white;
+ max-width:1250px;margin:auto;padding:190px 7% 0;
 }
-
-.tag{
- display:inline-block;
- background:var(--yellow);
- color:#111;
- padding:9px 17px;
- font-size:12px;
- font-weight:700;
- margin-bottom:25px;
+.hero-content .tag{
+ color:var(--secondary);letter-spacing:3px;font-size:13px;
+ font-weight:800;margin-bottom:20px;
 }
-
-.hero h1{
- font-size:clamp(38px,6vw,72px);
- line-height:1.2;
- font-weight:800;
+.hero-content h1{
+ font-size:clamp(38px,5vw,68px);
+ line-height:1.4;max-width:750px;font-weight:800;
 }
-
-.hero h1 {
- color:red;
+.hero-content p{
+ margin-top:23px;font-size:17px;color:#e4e9e5;
+ max-width:550px;line-height:2;
 }
-
-.hero p{
- font-family:'Hind Madurai',sans-serif;
- font-size:23px;
- margin-top:20px;
- color:#000000;
-}
-
-.hero-buttons{
- display:flex;
- flex-wrap:wrap;
- gap:15px;
- margin-top:35px;
-}
-
+.hero-buttons{display:flex;gap:15px;margin-top:30px;flex-wrap:wrap}
 .btn{
- padding:14px 25px;
- text-decoration:none;
- font-size:13px;
- font-weight:700;
- transition:.3s;
+ padding:14px 27px;border-radius:4px;font-size:13px;
+ font-weight:800;display:inline-block;transition:.3s;
 }
-
-.btn-primary{
- background:var(--red);
- color:white;
+.btn-gold{background:var(--secondary);color:#17231e}
+.btn-outline{border:1px solid white;color:white}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.slider-controls{
+ position:absolute;bottom:35px;right:7%;z-index:5;
+ display:flex;gap:10px;
 }
-
-.btn-outline{
- border:2px solid rgb(10, 6, 6);
- color:rgb(0, 0, 0);
+.slider-controls button{
+ width:43px;height:43px;border-radius:50%;
+ border:1px solid white;background:#ffffff20;color:white;
+ font-size:19px;cursor:pointer;
 }
-
-.btn:hover{
- transform:translateY(-4px);
+.dots{
+ position:absolute;bottom:48px;left:7%;z-index:5;display:flex;gap:8px;
 }
+.dot{width:25px;height:4px;background:#ffffff65;cursor:pointer}
+.dot.active{background:var(--secondary);width:45px}
 
-.marquee{
- background:var(--red);
- color:white;
- padding:15px 0;
- overflow:hidden;
- white-space:nowrap;
+.intro{
+ padding:75px 8%;background:var(--light);
+ display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center;
 }
-
-.marquee div{
- display:inline-block;
- animation:scroll 25s linear infinite;
- font-family:'Hind Madurai',sans-serif;
- font-size:20px;
- font-weight:600;
-}
-
-@keyframes scroll{
- from{transform:translateX(100%)}
- to{transform:translateX(-100%)}
-}
-
-.section{
- padding:85px 8%;
-}
-
-.section-title{
- text-align:center;
- margin-bottom:50px;
-}
-
-.section-title small{
- color:var(--red);
- font-weight:700;
+.intro-img img{width:100%;height:420px;object-fit:cover;border-radius:12px}
+.section-label{
+ color:#a77b2c;font-weight:800;font-size:12px;
  letter-spacing:2px;
 }
-
-.section-title h2{
- font-size:35px;
- margin-top:10px;
+.intro h2,.section-heading h2{
+ font-size:37px;color:var(--primary);margin:17px 0;
+}
+.intro p{font-size:15px;line-height:2;color:#666;margin-bottom:15px}
+.read-more{
+ display:inline-block;margin-top:12px;background:var(--primary);
+ color:white;padding:14px 25px;font-size:12px;font-weight:700;
 }
 
-.section-title p{
- color:#777;
- font-family:'Hind Madurai',sans-serif;
- margin-top:10px;
- font-size:17px;
+.values{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ background:var(--primary);color:white;padding:42px 8%;gap:30px;
 }
+.value{text-align:center;padding:15px}
+.value .symbol{font-size:34px;color:var(--secondary)}
+.value h3{margin:12px 0;font-size:19px}
+.value p{font-size:13px;color:#c6d5ce;line-height:1.9}
 
-.about{
- display:grid;
- grid-template-columns:1fr 1.2fr;
- gap:55px;
- align-items:center;
+.section{padding:85px 7%;background:white}
+.section-heading{text-align:center;margin-bottom:45px}
+.section-heading p{color:#777;font-size:14px;margin-top:10px}
+
+.work-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
 }
-
-.about-img{
- position:relative;
-}
-
-.about-img img{
- width:100%;
- height:450px;
- object-fit:cover;
-}
-
-.about-img:after{
- content:'';
- position:absolute;
- width:80%;
- height:80%;
- border:8px solid var(--yellow);
- top:25px;
- left:-20px;
- z-index:-1;
-}
-
-.about-content h2{
- font-size:35px;
- margin-bottom:18px;
-}
-
-.about-content h2 span{
- color:var(--red);
-}
-
-.about-content p{
- color:#666;
- line-height:1.9;
- font-family:'Hind Madurai',sans-serif;
- font-size:18px;
- margin-bottom:15px;
-}
-
-.signature{
- font-size:20px;
- font-weight:700;
- color:var(--red);
- margin-top:25px;
-}
-
-.stats{
- background:var(--black);
- color:white;
- display:grid;
- grid-template-columns:repeat(4,1fr);
- padding:55px 8%;
- text-align:center;
- gap:25px;
-}
-
-.stat h2{
- font-size:38px;
- color:var(--yellow);
-}
-
-.stat p{
- font-family:'Hind Madurai',sans-serif;
- margin-top:8px;
- font-size:17px;
-}
-
-.mission{
- background:#f7f7f7;
-}
-
-.cards{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:25px;
-}
-
-.card{
- background:white;
- padding:35px 25px;
- border-bottom:4px solid var(--red);
- box-shadow:0 5px 25px #0000000b;
+.work-card{
+ background:var(--light);padding:30px 25px;border-bottom:3px solid var(--secondary);
  transition:.3s;
 }
+.work-card:hover{transform:translateY(-7px);box-shadow:0 10px 30px #00000012}
+.work-icon{font-size:35px}
+.work-card h3{color:var(--primary);margin:17px 0 10px}
+.work-card p{font-size:13px;line-height:1.9;color:#777}
 
-.card:hover{
- transform:translateY(-8px);
- box-shadow:0 12px 30px #0002;
+.gallery{background:var(--light)}
+.gallery-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:17px;
 }
-
-.card .icon{
- font-size:35px;
- margin-bottom:18px;
-}
-
-.card h3{
- margin-bottom:12px;
- font-size:20px;
-}
-
-.card p{
- color:#777;
- font-family:'Hind Madurai',sans-serif;
- line-height:1.8;
- font-size:16px;
-}
-
-.quote{
- background:var(--red);
- color:white;
- text-align:center;
- padding:75px 10%;
-}
-
-.quote h2{
- font-family:'Hind Madurai',sans-serif;
- font-size:clamp(25px,4vw,42px);
- line-height:1.6;
-}
-
-.quote p{
- color:var(--yellow);
- margin-top:20px;
- font-weight:600;
-}
-
-.gallery{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:15px;
-}
-
-.gallery img{
- width:100%;
- height:240px;
- object-fit:cover;
+.gallery-grid img{
+ width:100%;height:250px;object-fit:cover;border-radius:4px;
  transition:.4s;
 }
+.gallery-grid img:hover{transform:scale(1.025)}
 
-.gallery img:hover{
- transform:scale(1.03);
-}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.news-card{border:1px solid #eee}
+.news-card img{width:100%;height:210px;object-fit:cover}
+.news-card div{padding:20px}
+.news-card small{color:#a77b2c;font-weight:700}
+.news-card h3{font-size:17px;margin:12px 0;color:var(--primary)}
+.news-card p{font-size:13px;line-height:1.9;color:#777}
 
 .contact{
- background:#f6f6f6;
+ background:var(--primary);color:white;padding:65px 8%;
+ display:flex;justify-content:space-between;align-items:center;gap:30px;
 }
-
-.contact-box{
- max-width:750px;
- margin:auto;
- background:white;
- padding:40px;
- box-shadow:0 5px 30px #0001;
-}
-
-.contact-box input,
-.contact-box textarea{
- width:100%;
- padding:15px;
- margin:10px 0;
- border:1px solid #ddd;
- font-family:inherit;
- outline:none;
-}
-
-.contact-box input:focus,
-.contact-box textarea:focus{
- border-color:var(--red);
-}
-
-.contact-box button{
- border:none;
- cursor:pointer;
- background:var(--red);
- color:white;
- padding:15px 30px;
- font-weight:700;
-}
+.contact h2{font-size:30px;margin-bottom:12px}
+.contact p{color:#d2ded8;font-size:14px}
+.contact a{background:var(--secondary);padding:15px 25px;color:#17231e;font-weight:800;font-size:13px}
 
 footer{
- background:#111;
- color:white;
- padding:45px 8%;
+ background:#101d18;color:white;padding:35px 7%;
  text-align:center;
 }
+footer p{font-size:12px;color:#aab9b0;line-height:2}
+.social{margin:18px 0;display:flex;justify-content:center;gap:20px;flex-wrap:wrap}
+.social a{color:var(--secondary);font-size:13px;font-weight:700}
 
-footer h2{
- color:var(--yellow);
- margin-bottom:12px;
+@media(max-width:1050px){
+ .navbar{flex-wrap:wrap}
+ .leaders{order:3;flex-basis:100%;justify-content:center}
+ nav{gap:12px}
+ nav a{font-size:10px}
 }
-
-footer p{
- color:#aaa;
- font-size:13px;
- margin-top:10px;
-}
-
-footer .footer-links{
- margin:20px 0;
-}
-
-footer a{
- color:white;
- text-decoration:none;
- margin:0 10px;
- font-size:13px;
-}
-
-@media(max-width:850px){
- nav{
- display:none;
- position:absolute;
- top:75px;
- left:0;
- width:100%;
- background:white;
- flex-direction:column;
- padding:25px;
- box-shadow:0 5px 10px #0001;
- }
- nav.active{display:flex}
+@media(max-width:700px){
+ .navbar{padding:10px 5%}
+ .brand{min-width:0}
+ .brand h2{font-size:15px}
+ .brand img{width:45px;height:45px}
+ .leaders{gap:2px;overflow-x:auto;justify-content:flex-start;padding:8px 0}
+ .leader img{width:38px;height:38px}
+ .leader span{font-size:7px}
  .menu-btn{display:block}
- .about{grid-template-columns:1fr}
- .cards{grid-template-columns:1fr 1fr}
- .stats{grid-template-columns:1fr 1fr}
- .gallery{grid-template-columns:1fr 1fr}
+ nav{
+  display:none;position:absolute;top:100%;left:0;width:100%;
+  background:white;padding:20px;flex-direction:column;
+  align-items:flex-start;box-shadow:0 8px 15px #0002;
+ }
+ nav.show{display:flex}
+ nav a{font-size:13px;padding:8px}
+ .hero{height:570px}
+ .hero-content{padding:10px 7% 0}
+ .hero-content p{font-size:14px}
+ .intro{grid-template-columns:1fr;padding:55px 7%;gap:30px}
+ .intro-img img{height:300px}
+ .intro h2,.section-heading h2{font-size:29px}
+ .values{grid-template-columns:1fr;gap:5px}
+ .work-grid,.gallery-grid,.news-grid{grid-template-columns:1fr}
+ .gallery-grid img{height:240px}
+ .section{padding:60px 7%}
+ .contact{flex-direction:column;align-items:flex-start}
 }
 
-@media(max-width:550px){
- .topbar{justify-content:center}
- .topbar span{display:none}
- header{padding:12px 5%}
- .hero{min-height:520px;padding:55px 7%}
- .hero p{font-size:19px}
- .section{padding:65px 6%}
- .section-title h2{font-size:28px}
- .cards{grid-template-columns:1fr}
- .gallery{grid-template-columns:1fr}
- .gallery img{height:220px}
- .contact-box{padding:22px}
+
+/* பெற்றோர் சிறு அறிமுகப் பகுதி */
+.parents-mini{
+ background:#123b32;color:white;padding:12px 5%;
+ display:grid;grid-template-columns:1fr 1fr;gap:18px;
+ border-bottom:3px solid var(--secondary);
 }
+.parent-mini-card{
+ display:flex;align-items:center;gap:13px;min-width:0;
+ max-width:680px;width:100%;margin:auto;
+}
+.parent-mini-card img{
+ width:208px;height:108px;min-width:58px;border-radius:20%;
+ object-fit:cover;border:1px solid var(--secondary);
+}
+.parent-mini-text{min-width:0}
+.parent-mini-text h3{font-size:20px;color:var(--secondary);margin-bottom:3px}
+.parent-mini-text p{font-size:11px;line-height:1.7;color:#f0f2ef}
+.parent-mini-text span{font-size:10px;color:#d5c39a;display:block;margin-top:3px}
+@media(max-width:700px){
+ .parents-mini{grid-template-columns:1fr;gap:12px;padding:12px 5%}
+ .parent-mini-card img{width:218px;height:118px;min-width:108px;}
+ .parent-mini-text p{font-size:10px}
+}
+
 </style>
 </head>
 
 <body>
 
-<div class="topbar">
- <div>மக்கள் சேவையே மகத்தான சேவை</div>
- <span>மக்களுடன்... மக்களுக்காக...</span>
-</div>
+
+
 
 <header>
- <div class="logo">
-  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGktdG8s6estiNumpK4W9yN1yisr3Eh0S5WxvaGnxuWc4bXVIfXzElNWFUZHObO8i4qDgdwUpfTFz98ah1mYl-1H3RSkgjRs4T7OeFBub2X-ME19Hm_7tczs0LVQoT-WW3AVDkP_yWL5iIc6Aft3CmqmfILNG4HKZHixnvztRa1yjkkhmBnxNtwcjfBRzs/s379/logo%20aathi.jpeg" alt="Leader Logo">
-  <style>
-  .logo img {
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 2px solid gold;
-}
-</style>
-  <div>
-   <h2>ஆதிமருத்துவன் சிவா </h2>
-   <p>OFFICIAL PROFILE</p>
-  </div>
- </div>
-<div class="leader-logos">
-    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPF32ubgvLf5LuU4tucMTSwwr_1252Ru0_Fx6g2A94R0S0ktE2lzbGIy7m7raZkJ_GCYNX2S7sXGFAT5RWk9w6iWnc6QuQ0AEp-Q3dg6npuyXuXtbVqM4gXGeTZNhVv9FDvNhkBWoBaLm18492UYbvFl4WOnluNJ8ne1YtRYzqZVxDt-nDC8oTgY8uNyvJ/s104/WhatsApp%20Image%202026-12-19%20at%204.33.53%20PM.jpeg" alt="Leader 1">
-    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjenGQ6-UtYZhega8cSgIX9_7exGa68U8uxWMLooB2TWDMLoDpUhZ79_b1xKaencxeFir3AUQ-FZNehBkNx7PW7FLHX99Bma-PdoNFTfqnMvDbdu58RiGMhCf8PhwYjlLSnZE1TQugtr_zLihn9nFZWGvF9vT_2fh3xIVyfjDPvXprApDU9Ms8xHv3T4vwU/s108/01.jpeg" alt="Leader 2">
-    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYUUi7RShTCfZjWGzI54U-xlgQCvhp23JCybH_74veYtR7GRoChac4N2oU4bwWsPocEdMnV63INGcqqdrU2C27fdLDBCvHl0rLkpAUGlYbCexd9nXr89yEGhP3-OBQtg4QBG-UzCuAl4k2K_mNGTIGuy8ZrPNydKaU2o20ARZ5Do87eS2B6FjSOQXJKChi/s104/02.jpeg" alt="Leader 3">
-    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6FkpN1s2yRxeKK6J3-Sasoq4hDPR6U8qDYvcqwyQ-YC45r0O-MNYfj2iI5TxBxgLunujOrmfkQqjixxq01jloJqwf3npyM2nwdcBd6lq4E31ATOSe_PkJhe9jsaa4ci_L9S3bfyP1YqeGYt5qjUWX0lCsPnCExrLEwdB4Wnf5GJxXkOYZk5DOA1vUKSQQ/s102/04.jpeg" alt="Leader 4">
-<style>
-    .leader-logos {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-left: 25px;
-    margin-right: auto;
-}
+ <div class="navbar">
 
-.leader-logos img {
-    width: 48px;
-    height: 48px;
-    border-radius: 30%;
-    object-fit: cover;
-    border: 1px solid #a48122;
-    padding: 2px;
-    background: rgb(250, 247, 247);
-    transition: 0.3s;
-}
+  <!-- இணையதள லோகோ -->
+  <a href="#home" class="brand">
+   <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiW12BIZePd4S0YulLlx-tQpqqsXUVS6V4Ers1UjAfn5HFBVYqGmKTzkGcTVHDwu3iauBCmMYGTep0hTo8AUiMYcg9kxIHQOkJHVuQqR7m7uha5I8tenhjqoWhheAt_uupb4N_aYO-S6-GLAqiF5zwvZHAo0Njvy-6dQ4-ryKG4ZBX9rXJnvgoTtRBZ4OVH/s837/1-removebg.png" alt="இணையதள லோகோ">
+   <div>
+    <h2>ஆதிமருத்துவன் சிவா</h2>
+    <small>அதிகாரப்பூர்வ இணையதளம்</small>
+   </div>
+  </a>
 
-.leader-logos img:hover {
-    transform: scale(1.12);
-    border-color: #b51224;
-}
-
-@media(max-width:850px) {
-    .leader-logos {
-        gap: 6px;
-        margin-left: auto;
-        margin-right: 15px;
-    }
-
-    .leader-logos img {
-        width: 35px;
-        height: 35px;
-    }
-}
-
-@media(max-width:450px) {
-    .leader-logos img {
-        width: 29px;
-        height: 29px;
-    }
-
-    .leader-logos {
-        gap: 4px;
-        margin-right: 8px;
-    }
-}
-</style>
-</div>
- <nav id="navbar">
-  <a href="#home">முகப்பு</a>
-  <a href="#about">என்னை பற்றி</a>
-  <a href="#mission">நோக்கம்</a>
-  <a href="#gallery">புகைப்படங்கள்</a>
-  <a href="#contact">தொடர்பு</a>
- </nav>
-
- <div class="menu-btn" onclick="toggleMenu()">☰</div>
-</header>
-
-<section class="hero" id="home">
- <div class="hero-content">
-  <div class="tag">சமூக மக்கள் சேவை</div>
-
-  <h1>
-   சமூக<br>மக்களின்<br>குரல்!
+  <!-- ஆறு முன்னாள் தலைவர்கள் -->
+  <div class="leaders">
+    <div class="leader">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKD5WCBwTs9sz5unfN1Ov3n3UfujXOtp_TVQ8BUBlnGJiw-i7kzE8gN6p9ZUoUQ9M6XEJfl3V_xs9UXaFU31_MndayQdvZNjAC_OkKSh76qCX5VHCsWFKlQrfrp1tHLyNpCth5Xi3JdpNJqB3Lxq8mv1DdO4F_L0GHXZwdZoll3d4Pz0__ibcXt9dgI-3j/s2000/Untitled%20Design%20(12).png" alt="தலைவர் 1">
+    <span></span>
+   </div>
+   <div class="leader">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirA0_4ss5wsHNZodP4Us1l3qjqtKneYZ2KvBXthrOS3elGrfRLuKwxYv-C8-D8TayCp0E1cHKEf_qYU7Qwf3-Exf_uqlEBIRGw42HdlNVAvFTniz6amsmtgSfiKIXRoYR814QoPxB_hqWkHy0D0PaPR11uwbvKAU1CO-LOnR5nQ8DqePMjZAuB3C7nwPZJ/s1254/afded118-55d5-4984-ab77-9c2d4a7737c1.png" alt="தலைவர் 1">
+    <span></span>
+   </div>
+   <div class="leader">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPF32ubgvLf5LuU4tucMTSwwr_1252Ru0_Fx6g2A94R0S0ktE2lzbGIy7m7raZkJ_GCYNX2S7sXGFAT5RWk9w6iWnc6QuQ0AEp-Q3dg6npuyXuXtbVqM4gXGeTZNhVv9FDvNhkBWoBaLm18492UYbvFl4WOnluNJ8ne1YtRYzqZVxDt-nDC8oTgY8uNyvJ/s104/WhatsApp%20Image%202026-12-19%20at%204.33.53%20PM.jpeg" alt="தலைவர் 2">
+    <span></span>
+   </div>
+   <div class="leader">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjenGQ6-UtYZhega8cSgIX9_7exGa68U8uxWMLooB2TWDMLoDpUhZ79_b1xKaencxeFir3AUQ-FZNehBkNx7PW7FLHX99Bma-PdoNFTfqnMvDbdu58RiGMhCf8PhwYjlLSnZE1TQugtr_zLihn9nFZWGvF9vT_2fh3xIVyfjDPvXprApDU9Ms8xHv3T4vwU/s108/01.jpeg" alt="தலைவர் 3">
+    <span></span>
+   </div>
+   <div class="leader">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYUUi7RShTCfZjWGzI54U-xlgQCvhp23JCybH_74veYtR7GRoChac4N2oU4bwWsPocEdMnV63INGcqqdrU2C27fdLDBCvHl0rLkpAUGlYbCexd9nXr89yEGhP3-OBQtg4QBG-UzCuAl4k2K_mNGTIGuy8ZrPNydKaU2o20ARZ5Do87eS2B6FjSOQXJKChi/s104/02.jpeg" alt="தலைவர் 4">
+    <span></span>
+   </div>
+   <div class="leader">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6FkpN1s2yRxeKK6J3-Sasoq4hDPR6U8qDYvcqwyQ-YC45r0O-MNYfj2iI5TxBxgLunujOrmfkQqjixxq01jloJqwf3npyM2nwdcBd6lq4E31ATOSe_PkJhe9jsaa4ci_L9S3bfyP1YqeGYt5qjUWX0lCsPnCExrLEwdB4Wnf5GJxXkOYZk5DOA1vUKSQQ/s102/04.jpeg" alt="தலைவர் 5">
+    <span></span>
+   </div>
    
-  </h1>
-
-  <p>மக்களுக்காக சிந்திப்போம்! மக்களுடன் இணைந்து செயல்படுவோம்!</p>
-
-  <div class="hero-buttons">
-   <a href="#about" class="btn btn-primary">என்னை பற்றி அறிய</a>
-   <a href="#contact" class="btn btn-outline">தொடர்பு கொள்ள</a>
   </div>
+
+  <!-- வழிசெலுத்தல் மெனு -->
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  <nav id="nav">
+   <a href="#home">முகப்பு</a>
+   <a href="#about">எங்களைப் பற்றி</a>
+   <a href="#work">செயல்பாடுகள்</a>
+   <a href="#gallery">புகைப்படங்கள்</a>
+   <a href="#news">செய்திகள்</a>
+   <a href="#contact">தொடர்பு</a>
+  </nav>
+ </div>
+</header>
+<!-- பெற்றோரின் அறிமுகம் மற்றும் அவர்களின் பொன்மொழிகள் -->
+<section class="parents-mini" aria-label="பெற்றோர் அறிமுகம்">
+ <div class="parent-mini-card"; align="center">
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWruDO2IcdxXeQRsoJrCiq-86mo1z3Gaf7f0Tgya6rbnxqsLqkoYr5N2dIAK2fNF7Z5GxP6baqShXQhQlmyCzZ3hym7uP7KQBg_pLyMEnmh3C1C0Z-DMDDdgLs4354phcAuM36OEw7C4BjXmgx55ynuHFBu7nmIwiAGnPjREWYdIbXsfxe8qgps-oBgWj_/s1536/ChatGPT%20Image%20Apr%2019,%202026,%2009_03_19%20PM.png" alt="தந்தையின் புகைப்படம்">
+  <div class="parent-mini-text">
+   <h3>" என்னை சமூகத்திற்கு பெற்றுத்தந்த தெய்வங்கள் " </h3>
+   
+   
+  
+ </div>
+ 
+ 
+</section>
+
+<!-- முகப்பு பட ஸ்லைடர் -->
+<section class="hero" id="home">
+<div class="slide" style="background-image:url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhS_7UPzSOinJfzzKVwZU8eKMvjuykE_AXfQEFF66cSIkMa4Fs6oNgJuRua77EaOz1ZObu9Je2rB2SKE_0tfaVokw4NRoHbMjJtyoF3R1mtE_4mUva9hecY06-eDChQ0lK8HRT6JNQ_QpXkanEH3mH6zzNUuuUi6-3mjLGs2VURmzdhBoYpHhLUpheI14WZ/s4288/DSC_018443.JPG')"></div>
+  <div class="slide" style="background-image:url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgaPxnz9_LSKfjJ6KzudYnj4Pn_LfSSc_XHO5KKW-yt0_uvSs8DkI3vpy95_smH9BX0-9AImxZL7BIDl3qkJGPPRu1Xec-RzmlBtPpiD8kkPkfy-r38aTMyT9oMY-vbrT_NiHvLeijnxD4UE2a2LnV0qwytyBqIjtCfZZpRnF45otq_tlWWuf6MLf0JARg/s4288/DSC_004811.JPG')"></div>
+<div class="slide" style="background-image:url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNnb-2vmquYo3yP451-_vcEdyxA0evlhT_mgo-0DgNktLXMNhjE2SI-Yqanl682F8VFRzsIuw5puo5Btw2kguFHzc3mjQdL9nmausHGubimU7vnpKBlde8g-kx2uUdLrPDldXOwVoz4rI1k36BD2NgCz6H6QsaTPuj5tczOs86qwFl1hC5P66Bp7T74Qdh/s2927/DSC_010911.JPG')"></div>
+ <div class="hero-content">
+ <!-- <div class="tag">அதிகாரப்பூர்வ மக்கள் சேவைத் தளம்</div>
+  
+ 
+  
+ </div> -->
+
+ <div class="dots">
+  <div class="dot active" onclick="showSlide(0)"></div>
+  <div class="dot" onclick="showSlide(1)"></div>
+  <div class="dot" onclick="showSlide(2)"></div>
+ </div>
+
+ <div class="slider-controls">
+  <button onclick="changeSlide(-1)">‹</button>
+  <button onclick="changeSlide(1)">›</button>
  </div>
 </section>
 
-<div class="marquee">
+<!-- தலைவரைப் பற்றி -->
+<section class="intro" id="about">
+ <div class="intro-img">
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiW12BIZePd4S0YulLlx-tQpqqsXUVS6V4Ers1UjAfn5HFBVYqGmKTzkGcTVHDwu3iauBCmMYGTep0hTo8AUiMYcg9kxIHQOkJHVuQqR7m7uha5I8tenhjqoWhheAt_uupb4N_aYO-S6-GLAqiF5zwvZHAo0Njvy-6dQ4-ryKG4ZBX9rXJnvgoTtRBZ4OVH/s837/1-removebg.png" alt="மக்கள் தலைவர்">
+ </div>
  <div>
-  ✦ சமூக மக்கள் நலன் ✦ சமூக கல்வி வளர்ச்சி ✦ சமூக இளைஞர் முன்னேற்றம் ✦
-  சமூக நீதி ✦ சமத்துவம் ✦
- </div>
-</div>
-
-<section class="section" id="about">
- <div class="about">
-
-  <div class="about-img">
-   <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiW12BIZePd4S0YulLlx-tQpqqsXUVS6V4Ers1UjAfn5HFBVYqGmKTzkGcTVHDwu3iauBCmMYGTep0hTo8AUiMYcg9kxIHQOkJHVuQqR7m7uha5I8tenhjqoWhheAt_uupb4N_aYO-S6-GLAqiF5zwvZHAo0Njvy-6dQ4-ryKG4ZBX9rXJnvgoTtRBZ4OVH/s837/1-removebg.png" alt="Profile portrait">
-  </div>
-
-  <div class="about-content">
-   <small style="color:#c90016;font-weight:bold">ABOUT ME</small>
-   <h2>வணக்கம்! நான் <span>ஆதிமருத்துவன் சிவா</span></h2>
-
-   <p>
-    சமூக மக்களின் நலனையும், முன்னேற்றத்தையும்
-    நோக்கமாகக் கொண்டு செயல்படும் ஒரு பொதுவாழ்க்கை நபர்.
-   </p>
-
-   <p>
-    கல்வி, இளைஞர் வளர்ச்சி, விவசாயம், வேலைவாய்ப்பு மற்றும்
-    அடிப்படை வசதிகள் போன்ற துறைகளில் சமூக மக்களின் தேவைகளை
-    அறிந்து செயல்படுவதே எனது நோக்கம்.
-   </p>
-
-   <p>
-    மக்களின் கருத்துகளைக் கேட்டு, அவர்களுடன் இணைந்து
-    ஒரு சிறந்த சமூகத்தை உருவாக்குவோம்.
-   </p>
-
-   <div class="signature">உங்கள் ஆதிமருத்துவன் சிவா</div>
-  </div>
-
+  <div class="section-label">அறிமுகம்</div>
+  <h2>தலைவரைப் பற்றி</h2>
+  <p>
+   இந்த அதிகாரப்பூர்வ இணையதளம் தலைவரின் பொதுவாழ்க்கைப் பயணம்,
+   பின்னணி, மக்கள் நலச் செயல்பாடுகள் மற்றும்
+   சமூகத்துடனான தொடர்புகள் பற்றிய தகவல்களை வழங்குகிறது.
+  </p>
+  <p>
+   மக்கள் நிகழ்வுகள், சமூக நலத் திட்டங்கள்,
+   அறிவிப்புகள் மற்றும் புதிய தகவல்களை இங்கே அறிந்துகொள்ளலாம்.
+  </p>
+  <a href="#contact" class="read-more">தொடர்பு கொள்ளுங்கள் →</a>
  </div>
 </section>
 
-<section class="stats">
- <div class="stat">
-  <h2>01</h2>
-  <p>சமூக மக்கள் சேவை</p>
+<!-- முக்கிய நோக்கங்கள் -->
+<section class="values">
+ <div class="value">
+  <div class="symbol">◈</div>
+  <h3>மக்கள் சேவை</h3>
+  <p>மக்கள் நலப் பணிகள் மற்றும் சமூக சேவை நடவடிக்கைகள் பற்றிய தகவல்கள்.</p>
  </div>
- <div class="stat">
-  <h2>02</h2>
-  <p>சமூக இளைஞர் வளர்ச்சி</p>
+ <div class="value">
+  <div class="symbol">◇</div>
+  <h3>சமூக நலன்</h3>
+  <p>சமூக நிகழ்ச்சிகள் மற்றும் மக்கள் பங்கேற்பு தொடர்பான தகவல்கள்.</p>
  </div>
- <div class="stat">
-  <h2>03</h2>
-  <p>கல்வி முன்னேற்றம்</p>
- </div>
- <div class="stat">
-  <h2>04</h2>
-  <p>சமூக நலன்</p>
+ <div class="value">
+  <div class="symbol">✦</div>
+  <h3>வளர்ச்சி</h3>
+  <p>வளர்ச்சித் திட்டங்கள் மற்றும் பொதுநல நிகழ்ச்சிகள் பற்றிய தகவல்கள்.</p>
  </div>
 </section>
 
-<section class="section mission" id="mission">
- <div class="section-title">
-  <small>OUR VISION</small>
-  <h2>எனது முக்கிய நோக்கங்கள்</h2>
-  <p>வளமான தமிழ்நாடு, வலிமையான சமுதாயம்!</p>
+<!-- செயல்பாடுகள் -->
+<section class="section" id="work">
+ <div class="section-heading">
+  <div class="section-label">மக்கள் நலச் செயல்பாடுகள்</div>
+  <h2>செயல்பாடுகள் மற்றும் முன்னெடுப்புகள்</h2>
+  <p>பொது நிகழ்ச்சிகள் மற்றும் சமூகப் பணிகள் பற்றிய தகவல்கள்.</p>
  </div>
 
- <div class="cards">
-  <div class="card">
-   <div class="icon">📚</div>
-   <h3>கல்வி வளர்ச்சி</h3>
-   <p>அனைவருக்கும் தரமான கல்வி மற்றும் மாணவர்களின் திறன் மேம்பாட்டிற்கு முக்கியத்துவம்.</p>
+ <div class="work-grid">
+  <div class="work-card">
+   <div class="work-icon">🏛️</div>
+   <h3>பொதுக் கூட்டங்கள்</h3>
+   <p>பொதுக் கூட்டங்கள் மற்றும் மக்கள் சந்திப்புகள் பற்றிய தகவல்கள்.</p>
   </div>
-
-  <div class="card">
-   <div class="icon">👨‍🎓</div>
-   <h3>சமூக இளைஞர் முன்னேற்றம்</h3>
-   <p>இளைஞர்களின் திறமை, வேலைவாய்ப்பு மற்றும் தொழில்முனைவோர் வளர்ச்சிக்கு ஆதரவு.</p>
+  <div class="work-card">
+   <div class="work-icon">🤝</div>
+   <h3>சமூகப் பணிகள்</h3>
+   <p>சமூக நல நிகழ்ச்சிகள் மற்றும் மக்கள் பங்கேற்பு பற்றிய தகவல்கள்.</p>
   </div>
-
-  <div class="card">
-   <div class="icon">🌾</div>
-   <h3>சமூக விவசாயிகள் நலன்</h3>
-   <p>விவசாயிகளின் தேவைகள் மற்றும் கிராமப்புற வளர்ச்சியில் கவனம் செலுத்துதல்.</p>
-  </div>
-
-  <div class="card">
-   <div class="icon">🏥</div>
-   <h3>மருத்துவ வசதி</h3>
-   <p>அனைத்து மக்களுக்கும் தரமான மருத்துவ வசதிகள் கிடைப்பதை ஊக்குவித்தல்.</p>
-  </div>
-
-  <div class="card">
-   <div class="icon">🏘️</div>
-   <h3>சமூக மக்களின் கிராமப்புற வளர்ச்சி</h3>
-   <p>சாலை, குடிநீர் மற்றும் அடிப்படை கட்டமைப்பு வசதிகளை மேம்படுத்துதல்.</p>
-  </div>
-
-  <div class="card">
-   <div class="icon">⚖️</div>
-   <h3>சமூக சமத்துவம்</h3>
-   <p>சமத்துவம், மனிதநேயம் மற்றும் அனைவருக்கும் சமமான வாய்ப்புகள்.</p>
+  <div class="work-card">
+   <div class="work-icon">📢</div>
+   <h3>பொது அறிவிப்புகள்</h3>
+   <p>முக்கிய அறிவிப்புகள், செய்திகள் மற்றும் பொதுத் தகவல்கள்.</p>
   </div>
  </div>
 </section>
 
-<section class="quote">
- <h2>
-  "மக்களின் நம்பிக்கையே எனது பலம்.<br>
-  மக்கள் நலனே எனது இலக்கு!"
- </h2>
- <p>— ஆதிமருத்துவன் சிவா</p>
-</section>
-
-<section class="section" id="gallery">
- <div class="section-title">
-  <small>PHOTO GALLERY</small>
-  <h2>நினைவுப் பதிவுகள்</h2>
-  <p>மக்களுடன் இணைந்த தருணங்கள்</p>
+<!-- புகைப்படத் தொகுப்பு -->
+<section class="section gallery" id="gallery">
+ <div class="section-heading">
+  <div class="section-label">புகைப்படத் தொகுப்பு</div>
+  <h2>நிகழ்வுகளின் புகைப்படங்கள்</h2>
+  <p>பொது நிகழ்ச்சிகள் மற்றும் மக்கள் நலப் பணிகளின் புகைப்படங்கள்.</p>
  </div>
-
- <div class="gallery">
-  <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=700" alt="Community gathering">
-  <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?w=700" alt="Education">
-  <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=700" alt="Community service">
-  <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=700" alt="Youth">
-  <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=700" alt="Public meeting">
-  <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=700" alt="Meeting">
+ <div class="gallery-grid">
+  <img src="assets/gallery/photo1.jpg" alt="பொது நிகழ்வு">
+  <img src="assets/gallery/photo2.jpg" alt="சமூக நிகழ்வு">
+  <img src="assets/gallery/photo3.jpg" alt="பொதுக் கூட்டம்">
+  <img src="assets/gallery/photo4.jpg" alt="மக்கள் நலப் பணி">
+  <img src="assets/gallery/photo5.jpg" alt="நிகழ்ச்சி">
+  <img src="assets/gallery/photo6.jpg" alt="பொது நிகழ்ச்சி">
  </div>
 </section>
 
-<section class="section contact" id="contact">
- <div class="section-title">
-  <small>GET IN TOUCH</small>
-  <h2>உங்கள் கருத்துகளை பகிருங்கள்</h2>
-  <p>உங்கள் குரல் எங்களுக்கு முக்கியம்!</p>
+<!-- செய்திகள் -->
+<section class="section" id="news">
+ <div class="section-heading">
+  <div class="section-label">சமீபத்திய தகவல்கள்</div>
+  <h2>செய்திகள் மற்றும் அறிவிப்புகள்</h2>
+  <p>சமீபத்திய நிகழ்வுகள் மற்றும் முக்கிய அறிவிப்புகள்.</p>
  </div>
-
- <div class="contact-box">
-  <form onsubmit="sendMessage(event)">
-   <input type="text" id="name" placeholder="உங்கள் பெயர்" required>
-   <input type="tel" id="phone" placeholder="தொலைபேசி எண்" required>
-   <textarea id="message" rows="5" placeholder="உங்கள் கருத்து..." required></textarea>
-   <button type="submit">செய்தி அனுப்பவும் →</button>
-  </form>
+ <div class="news-grid">
+  <div class="news-card">
+   <img src="assets/gallery/photo1.jpg" alt="செய்தி">
+   <div>
+    <small>பொது அறிவிப்பு</small>
+    <h3>பொது நிகழ்ச்சி</h3>
+    <p>நடைபெறவுள்ள பொதுநிகழ்ச்சிகள் மற்றும் செயல்பாடுகள் பற்றிய தகவல்கள்.</p>
+   </div>
+  </div>
+  <div class="news-card">
+   <img src="assets/gallery/photo2.jpg" alt="செய்தி">
+   <div>
+    <small>அறிவிப்பு</small>
+    <h3>சமூகக் கூட்டம்</h3>
+    <p>சமூகக் கூட்டங்கள் தொடர்பான தகவல்கள் மற்றும் அறிவிப்புகள்.</p>
+   </div>
+  </div>
+  <div class="news-card">
+   <img src="assets/gallery/photo3.jpg" alt="செய்தி">
+   <div>
+    <small>நிகழ்வு தகவல்</small>
+    <h3>சமீபத்திய செயல்பாடுகள்</h3>
+    <p>சமீபத்திய பொது நிகழ்வுகள் மற்றும் செயல்பாடுகள் பற்றிய தகவல்கள்.</p>
+   </div>
+  </div>
  </div>
 </section>
 
+<!-- தொடர்பு -->
+<section class="contact" id="contact">
+ <div>
+  <h2>எங்களுடன் தொடர்பில் இருங்கள்</h2>
+  <p>பொது விசாரணைகள் மற்றும் தொடர்புகளுக்கு அணுகவும்.</p>
+ </div>
+ <a href="mailto:contact@example.com">தொடர்பு கொள்ளுங்கள் →</a>
+</section>
+
+<!-- அடிக்குறிப்பு -->
 <footer>
  <h2>மக்கள் தலைவர்</h2>
- <p>மக்களுடன்... மக்களுக்காக... தமிழ்நாட்டின் முன்னேற்றத்திற்காக!</p>
-
- <div class="footer-links">
-  <a href="#home">முகப்பு</a>
-  <a href="#about">என்னை பற்றி</a>
-  <a href="#mission">நோக்கம்</a>
-  <a href="#contact">தொடர்பு</a>
+ <div class="social">
+  <a href="#">பேஸ்புக்</a>
+  <a href="#">இன்ஸ்டாகிராம்</a>
+  <a href="#">யூடியூப்</a>
+  <a href="#">எக்ஸ்</a>
  </div>
-
- <p>© 2026 ஆதிமருத்துவன் சிவா | Official Profile Website</p>
- <p>Developed by <a href="https://aravindvctech.vercel.app/" style="color: yellowgreen;">Aravind VC Tech</a></p>
+ <p>அதிகாரப்பூர்வ இணையதளம் | தமிழ்நாடு, இந்தியா</p>
+ <p>© 2026 அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.</p>
 </footer>
 
 <script>
-function toggleMenu(){
- document.getElementById("navbar").classList.toggle("active");
+let currentSlide=0;
+const slides=document.querySelectorAll('.slide');
+const dots=document.querySelectorAll('.dot');
+
+function showSlide(index){
+ currentSlide=(index+slides.length)%slides.length;
+ slides.forEach((s,i)=>s.classList.toggle('active',i===currentSlide));
+ dots.forEach((d,i)=>d.classList.toggle('active',i===currentSlide));
 }
 
-document.querySelectorAll("nav a").forEach(link=>{
- link.addEventListener("click",()=>{
-  document.getElementById("navbar").classList.remove("active");
+function changeSlide(direction){
+ showSlide(currentSlide+direction);
+}
+
+setInterval(()=>changeSlide(1),5000);
+
+function toggleMenu(){
+ document.getElementById('nav').classList.toggle('show');
+}
+
+document.querySelectorAll('#nav a').forEach(link=>{
+ link.addEventListener('click',()=>{
+  document.getElementById('nav').classList.remove('show');
  });
 });
-
-function sendMessage(e){
- e.preventDefault();
-
- let name=document.getElementById("name").value;
- let phone=document.getElementById("phone").value;
- let message=document.getElementById("message").value;
-
- let text=`Name: ${name}%0APhone: ${phone}%0AMessage: ${message}`;
-
- // Replace with the official contact WhatsApp number
- let number="91XXXXXXXXXX";
-
- window.open(`https://wa.me/${number}?text=${text}`,"_blank");
-}
 </script>
 
 </body>
 </html>
-
